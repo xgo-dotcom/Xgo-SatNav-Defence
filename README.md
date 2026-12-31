@@ -1,6 +1,6 @@
 # Xgo SatNav Defence — Route Planner Starter
 
-**Version: 1.3.2**  •  **Price: US$79 one-off**  •  Works offline, no account needed
+**Version: 1.3.2**  •  **Price: US$79 subscription**  •  Works offline, no account needed
 
 ## What's new in v1.3.0 (Dec 2026)
 
@@ -18,7 +18,7 @@
 - **Offline mode:** the built-in features run on your own device with no internet connection and no API key. A live connection, if you want one later, needs your own account/API key — see the Honest limits section below.
 
 
-**Price: US$79 one-off — By Joel Garland — Xgo AI**
+**Price: US$79 subscription — By Joel Garland — Xgo AI**
 
 A simple, non-weapon, non-combat navigation / route-planning demo for
 defence logistics and training. Demo data only.
@@ -124,6 +124,8 @@ authorisation before any real defence work.
 - `SAFETY.md` — safety statement
 - `config.example.json` — example settings, no real keys
 
+Also included in this package: `.editorconfig` · `.gitattributes` · `.github` · `.gitignore` · `BRANCH-PROTECTION.md` · `CHANGELOG.md` · `CODEOWNERS` · `CODE_OF_CONDUCT.md` · `CONTRIBUTING.md` · `GEMINI.md` · `LICENSE` · `PRIVACY.md` · `SECURITY.md` · `SUPPORT.md` · `test.js` — support, privacy, security, licence and GitHub permission files where shown. Ask first / pull request only / only moelzy merges; never send passwords, card details or codes.
+
 ## Speed — quicker response time
 
 - **Route planning is instant.** The demo calculates 7 legs / 114 km in well under a second, offline, with no network, no account, and no artificial delays.
@@ -134,7 +136,7 @@ authorisation before any real defence work.
 ## How Xgo compares with the big platforms — honestly
 
 - **Simple:** single-file or standard-library code a buyer can read, edit, and run on their own computer. No hidden service, no black box, no 100-file install.
-- **Offline demo, no subscription:** the demo runs with no account, no API key, and no internet connection. One-off price, no monthly fee, no per-message bill.
+- **Offline demo, subscription only:** the demo runs with no account, no API key, and no internet connection. Subscription only — no one-off purchase and no per-message bill from Xgo; cancel any time through Stripe (or PayPal once live).
 - **Yours to keep:** the files are the buyer's to run and change. No account to be locked out of, no platform change that takes a feature away overnight.
 - **Honest limits, in writing:** every pack says what it does not do.
 
@@ -150,7 +152,7 @@ No Gemini 5 exists as of Dec 2026 — latest is Gemini 3.8 Flash / Gemini 3 Pro.
 
 **What this product does with it:** Optional upgrade: ask Gemini to turn a route report into a plain-language briefing for a training debrief. Only ever use the made-up sample waypoints — never real operational data. The planner itself stays local and offline.
 
-**Honest limits:** This product does not beat Gemini on raw capability, model size, or scale — Gemini is Google's model, and this starter simply gives you a simple way to use it. Gemini needs internet, your own key, and Google's usage terms (which may include charges). The product still works fully offline without Gemini. Gemini can get things wrong, so check its answers before acting on them. What Xgo offers instead is honest and simple: a one-off price, no subscription, no account needed, and a starter made to help people.
+**Honest limits:** This product does not beat Gemini on raw capability, model size, or scale — Gemini is Google's model, and this starter simply gives you a simple way to use it. Gemini needs internet, your own key, and Google's usage terms (which may include charges). The product still works fully offline without Gemini. Gemini can get things wrong, so check its answers before acting on them. What Xgo offers instead is honest and simple: a subscription price, subscription only, no account needed, and a starter made to help people.
 
 ## Future-proofing (v1.3.2 — Dec 2026)
 
@@ -168,3 +170,21 @@ No Gemini 5 exists as of Dec 2026 — latest is Gemini 3.8 Flash / Gemini 3 Pro.
 - How to use: follow this README's setup steps on your own machine; keep credentials in your own config, never commit secrets.
 - Guide picture (`guide.png`) and promo video (`promo.mp4`) live in the GitHub package where published.
 - © Joel Garland / Xgo — All Rights Reserved. Ask first before coding: open an issue, pull request only, at least 1 approval, moelzy merges.
+
+## 👑 Subscribe — A$20/month (Stripe or PayPal, subscription only)
+
+- **Subscribe with Stripe — A$20/month:** live now — [subscribe safely on Stripe](https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00) (pay only on Stripe checkout).
+- **Subscribe with PayPal — A$20/month:** checkout being set up by the owner (not live yet, no payment taken here).
+- Subscription only — no one-off purchase. Software package + app included; cancel any time with Stripe (or PayPal once live).
+- Pay only on Stripe or PayPal checkout — never by bank transfer, gift card or code. No card details are entered in this app.
+- PayPal subscription checkout is still being set up by the owner; the Stripe link above is the live checkout. Owner bank/tax setup stays inside Stripe/PayPal only — never in chat or this repo.
+
+
+## Support
+
+See `SUPPORT.md` for how to get help, the honest demo/starter limits, and the permission-only contribution rules (ask first, pull request only, only moelzy merges).
+
+
+## Package picture
+
+Xgo SatNav Defence uses the Xgo realistic professional v4 picture (deep navy/gold, adult presentation, no cartoon/kid look), embedded as the hero/guide picture in `the package picture pack`. Image: AI-generated realistic picture — not a photograph. Honest limits: Visible wording is now realistic (“Route simulation”, no “live tracking” claim, no DEMO banner); the full….
